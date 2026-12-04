@@ -17,6 +17,8 @@ Open-source agent skills (Hermes) that run real pipelines end-to-end: no key jug
 | [MemoryDiary](https://github.com/FelixM2011/MemoryDiary) | Durable memory: appends chat messages &amp; life experiences to per-chat Markdown daily journals (optional yearly rotation), keyless |
 | [Stocks-and-Market-Analysis](https://github.com/FelixM2011/Stocks-and-Market-Analysis) | Multi-stock market analysis engine — full TA chapters, keyless data sources |
 | [project-research](https://github.com/FelixM2011/project-research) | Project management & research assistant: local project state + web search workflows |
+| [securitycamwatch](https://github.com/FelixM2011/securitycamwatch) | camwatch — windowed person detection for IP cameras (YOLO11n/ONNX, keyless): annotated Telegram alerts + MP4 clip of the whole visit |
+| [austrian-rent-vpi-calc](https://github.com/FelixM2011/austrian-rent-vpi-calc) | Austrian CPI/VPI indexed-rent calculator for residential/garage/commercial lease profiles — strictly computed from Statistics Austria open-data index snapshots (Decimal, keyless) |
 
 ## How I work
 
